@@ -352,4 +352,4 @@ while True:
             core.wait(0.5)
             response_given = True
             waiting_for_next_trial = True
-            noaudio_playing = False
+            audio_playing = False
