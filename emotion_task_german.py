@@ -134,15 +134,15 @@ trial_start_time = ""
 
 def correct_answer(filename):
 
-    name = filename.lower()
+    filename = filename.lower()
 
-    if "happy" in name:
+    if "gl" in filename:
         return "Happy"
 
-    elif "sad" in name:
+    elif "traurig" in filename:
         return "Sad"
 
-    elif "angry" in name:
+    elif "w" in filename and "tend" in filename:
         return "Angry"
 
     else:
